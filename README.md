@@ -4,7 +4,7 @@ This repository contains my solutions for the [Advent of Code](https://adventofc
 
 The project structure and tooling are powered by the [aoc](https://hex.pm/packages/aoc) package, which handles input fetching, file generation, and execution logic.
 
-<img src="https://img.shields.io/badge/2%20%E2%AD%90-blue?style=for-the-badge&label=2025" alt="2 ⭐">
+<img src="https://img.shields.io/badge/4%20%E2%AD%90-blue?style=for-the-badge&label=2025" alt="4 ⭐">
 
 ## 📂 Project Structure
 
@@ -14,14 +14,14 @@ Because this project uses the `aoc` helper, the file organization is standardize
 
 The actual logic for each day resides here.
 
-* **Location:** `lib/advent_of_code/yYY/dayXX.ex`
+* **Location:** `lib/advent_of_code/solutions/yYY/dayXX.ex`
 * **Structure:** Each file usually contains a `part1/1` and `part2/1` function where you write your solution code.
 
 ### 2. Tests (`/test`)
 
 This is where example cases provided in the puzzle description are validated.
 
-* **Location:** `test/YYYY/advent_of_code/dayXX_test.exs`
+* **Location:** `test/YYYY/dayXX_test.exs`
 * **How to modify:** Open the corresponding test file to add the example inputs provided by the puzzle description.
 
     ```elixir
